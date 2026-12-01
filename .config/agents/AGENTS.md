@@ -50,7 +50,9 @@ Scrivi come un manuale di manutenzione aeronautica: frasi brevi, un'azione per p
 - Si scrive a partire dall'effetto del cambiamento, non dall'elenco dei file. Ogni parte del diff trova la sua spiegazione in un punto; nessun punto parla di cose che nel diff non ci sono.
 - Restano fuori: dettagli implementativi, elenchi pagina per pagina o file per file, misure e verifiche fatte, storia dei commit, sezioni "fuori da questa PR". Quelle informazioni si riportano in chat, non nel testo.
 - Più dettaglio solo se lo chiedo esplicitamente.
-- Misura di riferimento per una descrizione di PR: link alla card, una riga che dice il soggetto del cambiamento (es. "Modifiche SEO alla struttura dei titoli di homepage e landing:"), poi 2-4 punti di una riga o due ciascuno.
+- Struttura di una descrizione di PR: link alla card, una riga che dice il soggetto del cambiamento, poi le modifiche.
+- Se le modifiche sono più di una, vanno in un elenco. I punti sono sintetici e non si dilungano sui dettagli implementativi, salvo quando servono a capire la modifica.
+- Quello che non è né soggetto né modifica non va nell'elenco: va sotto, in paragrafi appositi (es. motivo dell'implementazione, note, dettagli rilevanti, operazioni pre/post deploy, etc.).
 
 ## Lavoro su una lista di punti (review, spiegazioni a scaletta, checklist)
 
